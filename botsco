@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bots que venden 24/7 | [Tu Marca]</title>
+  <meta name="description" content="Asistentes virtuales que responden, califican y agendan por ti. MVP en 48h, prueba 7 días."/>
+  <style>
+    :root { --bg:#0b0b0f; --fg:#e9e9ef; --muted:#b7b7c6; --brand:#7c5cff; --card:#15151d; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial;background:var(--bg);color:var(--fg)}
+    a{color:var(--brand);text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--brand);color:#fff;font-weight:600}
+    .btn.outline{background:transparent;border:1px solid var(--brand);color:var(--fg)}
+    .hero{padding:80px 0 40px;text-align:center}
+    h1{font-size:clamp(30px,4vw,48px);line-height:1.1;margin:0 0 12px}
+    .lead{color:var(--muted);font-size:clamp(16px,2vw,20px)}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+    .card{background:var(--card);border:1px solid #232334;border-radius:16px;padding:18px}
+    .section{padding:40px 0} h2{font-size:28px;margin:0 0 12px} h3{margin:0 0 8px;font-size:18px}
+    input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #2a2a38;background:#101018;color:var(--fg)}
+    footer{padding:40px 0;color:var(--muted);font-size:14px;text-align:center}
+  </style>
+</head>
+<body>
+  <header class="wrap row" style="justify-content:space-between">
+    <div class="row"><div style="padding:6px 10px;border-radius:999px;background:#1e1e29;border:1px solid #2a2a38;">[Tu Marca]</div>
+      <nav class="row"><a href="#beneficios">Beneficios</a><a href="#como">Cómo funciona</a><a href="#demo">Demo</a></nav>
+    </div>
+    <div class="row">
+      <a class="btn outline" href="https://wa.me/57XXXXXXXXXX?text=Quiero%20un%20bot%20demo">WhatsApp</a>
+      <a class="btn" href="#demo">Probar mi bot gratis</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Tu nuevo vendedor digital, disponible 24/7</h1>
+      <p class="lead">Creamos asistentes virtuales que responden, califican y agendan por ti—sin contratar más personal.</p>
+      <div class="row" style="justify-content:center;margin-top:16px">
+        <a class="btn" href="#demo">Probar mi bot gratis</a>
+        <a class="btn outline" href="#como">Ver cómo funciona</a>
+      </div>
+    </section>
+
+    <section id="beneficios" class="section">
+      <h2>Beneficios que importan</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card"><h3>💬 Atiende sin parar</h3><p class="muted">Respuestas inmediatas incluso fuera de horario.</p></div>
+        <div class="card"><h3>⚡ Convierte más</h3><p class="muted">Del chat a la cita, reserva o compra.</p></div>
+        <div class="card"><h3>🔌 Integraciones</h3><p class="muted">WhatsApp, Google Sheets, CRM, email con n8n.</p></div>
+        <div class="card"><h3>📈 Medible</h3><p class="muted">Leads, citas y show‑up en un panel simple.</p></div>
+      </div>
+    </section>
+
+    <section id="como" class="section">
+      <h2>Cómo funciona</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card"><h3>1) Diagnóstico</h3><p class="muted">15 minutos para entender tu negocio y el objetivo del bot.</p></div>
+        <div class="card"><h3>2) MVP en 48 h</h3><p class="muted">Bot conversacional + automatizaciones básicas.</p></div>
+        <div class="card"><h3>3) Prueba 7 días</h3><p class="muted">Si genera resultados, lo escalamos; si no, no sigues pagando.</p></div>
+      </div>
+    </section>
+
+    <section id="demo" class="section">
+      <h2>Pide tu demo gratis</h2>
+      <p class="muted">Déjanos tus datos y en 48 horas tendrás un bot funcional para probar 7 días.</p>
+      <form method="post" action="https://TU_WEBHOOK_N8N">
+        <input name="nombre" placeholder="Tu nombre" required />
+        <input name="empresa" placeholder="Empresa o marca" required />
+        <input name="whatsapp" placeholder="WhatsApp (con indicativo)" required />
+        <select name="nicho" required>
+          <option value="">¿Para qué sector?</option>
+          <option>Inmobiliaria</option><option>Remodelación</option><option>Restaurantes</option>
+          <option>Salud</option><option>Educación</option><option>Turismo</option><option>Otro</option>
+        </select>
+        <textarea name="objetivo" rows="3" placeholder="¿Qué quieres que haga el bot? (ej: captar y agendar)"></textarea>
+        <button class="btn" type="submit">Quiero mi demo</button>
+        <div style="margin-top:8px;text-align:center">
+          <a class="btn outline" href="https://wa.me/57XXXXXXXXXX?text=Quiero%20mi%20demo%20de%20bot">O háblanos por WhatsApp</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Chatbase -->
+  <script>
+  (function(){
+    if(!window.chatbase||window.chatbase("getState")!=="initialized"){
+      window.chatbase=(...a)=>{window.chatbase.q=window.chatbase.q||[];window.chatbase.q.push(a)};
+      window.chatbase=new Proxy(window.chatbase,{get(t,p){if(p==="q"){return t.q}return(...args)=>t(p,...args)}});
+    }
+    const onLoad=function(){
+      const s=document.createElement("script");
+      s.src="https://www.chatbase.co/embed.min.js";
+      s.id="ODGAG6BonDrPxuj4gE37i"; /* tu ID de Chatbase */
+      s.domain="www.chatbase.co";
+      document.body.appendChild(s);
+    };
+    if(document.readyState==="complete"){onLoad()} else {window.addEventListener("load",onLoad)}
+  })();
+  </script>
+
+  <footer><div class="wrap">© <span id="y"></span> [Tu Marca] · Medellín/Envigado · <a href="mailto:hola@tumarca.com">hola@tumarca.com</a></div></footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
